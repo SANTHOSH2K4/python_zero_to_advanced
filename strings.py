@@ -161,7 +161,7 @@ try:
 except TypeError as e:
     print("Immutability error:", e)
 
-#if you want to modify string, you need to create a new one using list conversion
+#if you want to modify string, you need to create a new list of characters
 s3=s2
 s3=list(s3)
 s3[0]='H'
